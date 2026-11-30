@@ -48,7 +48,7 @@ async function cargarNotificaciones() {
   for (const n of notificaciones) {
     const aviso = document.createElement('div');
     aviso.className = 'aviso';
-    aviso.innerHTML = `<span>${n.mensaje}</span><button data-id="${n.id}" class="btnCerrarAviso">Entendido</button><button data-id="${n.id}" class="btnEliminarAviso">Eliminar</button>`;
+    aviso.innerHTML = `<span>${n.mensaje}</span><button data-id="${n._id}" class="btnCerrarAviso">Entendido</button><button data-id="${n._id}" class="btnEliminarAviso">Eliminar</button>`;
     contenedor.appendChild(aviso);
   }
 
