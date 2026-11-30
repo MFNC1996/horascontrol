@@ -9,4 +9,4 @@ const auditoriaSchema = new mongoose.Schema({
   fecha: { type: Date, default: Date.now },
 });
 
-module.exports = mongoose.model('Auditoria', auditoriaSchema);
+module.exports = mongoose.model('Auditoria', auditoriaSchema, 'auditorias');

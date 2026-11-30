@@ -12,4 +12,6 @@ const marcacionSchema = new mongoose.Schema({
 // (que son las más frecuentes del sistema) sean rápidas incluso con muchos registros.
 marcacionSchema.index({ colaboradorId: 1, fechaHora: -1 });
 
-module.exports = mongoose.model('Marcacion', marcacionSchema);
+// nombre de colección fijado explícito: el plural automático de Mongoose (en inglés)
+// lo habría dejado como "marcacions", no "marcaciones".
+module.exports = mongoose.model('Marcacion', marcacionSchema, 'marcaciones');

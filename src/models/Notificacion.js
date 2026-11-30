@@ -8,4 +8,6 @@ const notificacionSchema = new mongoose.Schema({
   createdAt: { type: Date, default: Date.now },
 });
 
-module.exports = mongoose.model('Notificacion', notificacionSchema);
+// nombre de colección fijado explícito: el plural automático de Mongoose (en inglés)
+// lo habría dejado como "notificacions", no "notificaciones".
+module.exports = mongoose.model('Notificacion', notificacionSchema, 'notificaciones');

@@ -6,4 +6,4 @@ const horarioSchema = new mongoose.Schema({
   horasEsperadasSemana: { type: Number, default: 40 }, // el admin lo puede ajustar desde el panel
 });
 
-module.exports = mongoose.model('Horario', horarioSchema);
+module.exports = mongoose.model('Horario', horarioSchema, 'horarios');

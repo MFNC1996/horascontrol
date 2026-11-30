@@ -11,4 +11,4 @@ const usuarioSchema = new mongoose.Schema({
   activo: { type: Boolean, default: true }, // si el admin lo desactiva, no puede volver a iniciar sesión
 });
 
-module.exports = mongoose.model('Usuario', usuarioSchema);
+module.exports = mongoose.model('Usuario', usuarioSchema, 'usuarios');
